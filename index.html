@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AgriHarvest AI - Robot AI thu hoạch và kiểm tra chất lượng nông sản thông minh. Giải pháp nông nghiệp công nghệ cao từ Robotist - Startup 2026." />
+  <meta name="keywords" content="AgriHarvest AI, robot nông nghiệp, thu hoạch tự động, AI nông nghiệp, dâu tây, Robotist" />
+  <meta property="og:title" content="AgriHarvest AI | Robot AI Thu Hoạch Nông Sản Thông Minh" />
+  <meta property="og:description" content="Giải pháp robot AI thu hoạch, phân loại và giám sát chất lượng nông sản tại vườn." />
+  <title>AgriHarvest AI | Robot AI Thu Hoạch & Phân Loại Nông Sản</title>
+  <link rel="reconnect" href="https://fonts.googleapis.com" />
+  <link rel="reconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon">🌱</span>
+        <span class="logo-text">AgriHarvest <span class="logo-accent">AI</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">Giới Thiệu</a></li>
+        <li><a href="#product" class="nav-link">Sản Phẩm</a></li>
+        <li><a href="#market" class="nav-link">Thị Trường</a></li>
+        <li><a href="#impact" class="nav-link">Tác Động</a></li>
+        <li><a href="#finance" class="nav-link">Tài Chính</a></li>
+        <li><a href="#team" class="nav-link">Đội Ngũ</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" id="nav-cta-btn">Liên Hệ</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-particles" id="particles-container"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Robotist · Startup 2026
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-title-line">Robot AI</span>
+          <span class="hero-title-accent">Thu Hoạch</span>
+          <span class="hero-title-line">Nông Sản Thông Minh</span>
+        </h1>
+        <p class="hero-subtitle">
+          AgriHarvest AI ứng dụng <strong>Hyperspectral Imaging</strong>, <strong>Computer Vision</strong> và <strong>Robot tự hành</strong> để cách mạng hóa thu hoạch, phân loại và giám sát chất lượng nông sản ngay tại vườn.
+        </p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-value">98.78%</span>
+            <span class="stat-label">Độ chính xác phát hiện sâu bệnh</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-value">75%</span>
+            <span class="stat-label">Giảm chi phí lao động</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-value">40%</span>
+            <span class="stat-label">Tiết kiệm nước tưới tiêu</span>
+          </div>
+        </div>
+        <div class="hero-cta-group">
+          <a href="#product" class="btn-primary" id="hero-explore-btn">
+            <span>Khám Phá Sản Phẩm</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#about" class="btn-outline" id="hero-learn-btn">Tìm Hiểu Thêm</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="assets/robot_harvesting.png" alt="Robot AI thu hoạch dâu tây" class="hero-img" id="hero-robot-img" />
+          <div class="hero-image-glow"></div>
+          <div class="floating-badge badge-1">
+            <span class="fb-icon">🤖</span>
+            <span>Robot AI</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <span class="fb-icon">📷</span>
+            <span>HSI Camera</span>
+          </div>
+          <div class="floating-badge badge-3">
+            <span class="fb-icon">📊</span>
+            <span>Phân loại tự động</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Cuộn để khám phá</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / PROBLEM SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Vấn Đề</span>
+        <h2 class="section-title">Nông Nghiệp Việt Nam <br/><span class="text-accent">Đang Đối Mặt</span> Thách Thức Lớn</h2>
+      </div>
+      <div class="problems-grid">
+        <div class="problem-card" data-delay="0">
+          <div class="problem-icon-wrap" style="--icon-color: #ef4444;">
+            <span class="problem-icon">👥</span>
+          </div>
+          <h3>Thiếu Hụt Lao Động</h3>
+          <p>70% hộ nông dân Việt Nam canh tác dưới 0.5 ha. Lao động nông nghiệp già hóa, thiếu nhân lực thủ công trong mùa vụ thu hoạch cao điểm.</p>
+        </div>
+        <div class="problem-card" data-delay="100">
+          <div class="problem-icon-wrap" style="--icon-color: #f97316;">
+            <span class="problem-icon">📉</span>
+          </div>
+          <h3>Tổn Thất Sau Thu Hoạch</h3>
+          <p>Chất lượng không đồng đều, hư hỏng sau thu hoạch cao do phân loại thủ công kém chính xác, làm giảm giá trị xuất khẩu.</p>
+        </div>
+        <div class="problem-card" data-delay="200">
+          <div class="problem-icon-wrap" style="--icon-color: #8b5cf6;">
+            <span class="problem-icon">🐛</span>
+          </div>
+          <h3>Dịch Bệnh Cây Trồng</h3>
+          <p>Sâu bệnh phát triển khó phát hiện sớm bằng mắt thường, dẫn đến lạm dụng thuốc bảo vệ thực vật và ảnh hưởng môi trường.</p>
+        </div>
+        <div class="problem-card" data-delay="300">
+          <div class="problem-icon-wrap" style="--icon-color: #06b6d4;">
+            <span class="problem-icon">💧</span>
+          </div>
+          <h3>Lãng Phí Tài Nguyên</h3>
+          <p>Tưới tiêu và bón phân không chính xác gây lãng phí nước, phân bón và ô nhiễm môi trường trong sản xuất nông nghiệp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT SECTION ===== -->
+  <section class="product" id="product">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Sản Phẩm</span>
+        <h2 class="section-title">Tổng Quan Kiến Trúc <span class="text-accent">Hệ Thống</span></h2>
+        <p class="section-desc">Pipeline 5 bước từ thu nhận ảnh siêu quang phổ đến phân tích &amp; phân loại AI tự động</p>
+      </div>
+
+      <!-- SYSTEM PIPELINE OVERVIEW -->
+      <div class="sys-pipeline">
+        <div class="sys-step">
+          <div class="ss-num">1</div>
+          <div class="ss-icon">📷</div>
+          <div class="ss-body"><h4>Thu Nhận Ảnh Hyperspectral</h4><p>NIR HSI Camera quét line-scan qua băng tải</p></div>
+          <div class="ss-tech">HSI Acquisition</div>
+        </div>
+        <div class="sys-arrow">→</div>
+        <div class="sys-step">
+          <div class="ss-num">2</div>
+          <div class="ss-icon">📊</div>
+          <div class="ss-body"><h4>Dữ Liệu Hyperspectral</h4><p>Khối dữ liệu 3D (M×N×λ) đa băng tần</p></div>
+          <div class="ss-tech">Data Cube M×N×λ</div>
+        </div>
+        <div class="sys-arrow">→</div>
+        <div class="sys-step">
+          <div class="ss-num">3</div>
+          <div class="ss-icon">🔬</div>
+          <div class="ss-body"><h4>Đánh Giá Chất Lượng</h4><p>Brix measurement — đo lượng đường không xâm lấn</p></div>
+          <div class="ss-tech">Internal Quality</div>
+        </div>
+        <div class="sys-arrow">→</div>
+        <div class="sys-step">
+          <div class="ss-num">4</div>
+          <div class="ss-icon">💡</div>
+          <div class="ss-body"><h4>Cấu Hình Quang Học</h4><p>Light bar + camera phản xạ đa góc</p></div>
+          <div class="ss-tech">Optical Config</div>
+        </div>
+        <div class="sys-arrow">→</div>
+        <div class="sys-step">
+          <div class="ss-num">5</div>
+          <div class="ss-icon">🤖</div>
+          <div class="ss-body"><h4>Phân Tích &amp; Phân Loại AI</h4><p>RGB → Segmentation → Features → Label</p></div>
+          <div class="ss-tech">AI Classification</div>
+        </div>
+      </div>
+
+      <!-- 5 FEATURE BADGES -->
+      <div class="sys-badges">
+        <div class="sysbadge"><span class="sb-icon">🛡️</span><span class="sb-label">Không phá hủy</span><span class="sb-en">Non-destructive</span></div>
+        <div class="sysbadge"><span class="sb-icon">🔍</span><span class="sb-label">Đo toàn diện</span><span class="sb-en">Comprehensive</span></div>
+        <div class="sysbadge"><span class="sb-icon">⚡</span><span class="sb-label">Thời gian thực</span><span class="sb-en">Real-time</span></div>
+        <div class="sysbadge"><span class="sb-icon">🎯</span><span class="sb-label">Độ chính xác cao</span><span class="sb-en">High accuracy</span></div>
+        <div class="sysbadge"><span class="sb-icon">🚜</span><span class="sb-label">Tối ưu thu hoạch</span><span class="sb-en">Harvest optimization</span></div>
+      </div>
+
+      <!-- PHASE TABS -->
+      <div class="phase-tabs">
+        <button class="phase-tab active" id="tab-phase1" data-tab="phase1">
+          <span class="tab-num">PHASE 1</span>
+          <span class="tab-label">HSI Data Analytics</span>
+        </button>
+        <div class="tab-arrow">→</div>
+        <button class="phase-tab" id="tab-phase2" data-tab="phase2">
+          <span class="tab-num">PHASE 2</span>
+          <span class="tab-label">Optimization Detection</span>
+        </button>
+        <div class="tab-arrow">→</div>
+        <button class="phase-tab" id="tab-phase3" data-tab="phase3">
+          <span class="tab-num">PHASE 3</span>
+          <span class="tab-label">Pathfinding Algorithms</span>
+        </button>
+      </div>
+
+      <div class="phase-content-area">
+
+        <!-- PHASE 1: HSI DATA ANALYTICS -->
+        <div class="phase-content active" id="phase1">
+          <div class="p1-layout">
+            <div class="p1-robot-col">
+              <div class="robot-diagram">
+                <div class="rd-menu">
+                  <button class="rd-menu-btn active" data-system="arm">
+                    <span class="rd-menu-icon">🤖</span>
+                    <span class="rd-menu-text">ARM System</span>
+                  </button>
+                  <button class="rd-menu-btn" data-system="hsi">
+                    <span class="rd-menu-icon">📷</span>
+                    <span class="rd-menu-text">HSI Camera</span>
+                  </button>
+                  <button class="rd-menu-btn" data-system="ai">
+                    <span class="rd-menu-icon">🧠</span>
+                    <span class="rd-menu-text">AI System</span>
+                  </button>
+                </div>
+                <div class="rd-display">
+                  <!-- ARM System Content -->
+                  <div class="rd-sys-content active" id="sys-arm">
+                    <div class="rd-sys-visual">
+                      <img src="assets/robot_arm_real.png" alt="ARM System" class="rd-sys-img" />
+                    </div>
+                    <div class="rd-sys-details">
+                      <h4>Cánh Tay Robot Song Hành</h4>
+                      <p>Hệ thống dual-arm robot Franka Panda thu hoạch chính xác quả dâu tây từ nhiều hướng mà không làm ảnh hưởng đến thân cây.</p>
+                      <ul class="rd-sys-specs-list">
+                        <li><strong>Cấu hình:</strong> <span>6-DOF ARM Manipulator</span></li>
+                        <li><strong>Cơ cấu gắp:</strong> <span>Gripper silicon điều khiển lực</span></li>
+                        <li><strong>Tốc độ thu hoạch:</strong> <span>1.5s / quả dâu tây</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <!-- HSI Camera Content -->
+                  <div class="rd-sys-content" id="sys-hsi">
+                    <div class="rd-sys-visual">
+                      <img src="assets/hsi_analysis.png" alt="HSI Camera System" class="rd-sys-img" />
+                    </div>
+                    <div class="rd-sys-details">
+                      <h4>Camera Siêu Quang Phổ NIR</h4>
+                      <p>NIR Hyperspectral Camera quét phổ dâu tây ở hàng trăm bước sóng để kiểm tra chất lượng &amp; sâu bệnh khuất bên trong quả.</p>
+                      <ul class="rd-sys-specs-list">
+                        <li><strong>Dải quang phổ:</strong> <span>900nm - 1700nm</span></li>
+                        <li><strong>Kiểu quét:</strong> <span>Line-scan HSI Camera</span></li>
+                        <li><strong>Độ nhạy:</strong> <span>Phát hiện sâu bệnh ẩn sớm</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <!-- AI System Content -->
+                  <div class="rd-sys-content" id="sys-ai">
+                    <div class="rd-sys-visual">
+                      <img src="assets/ai_processor.png" alt="AI Processor" class="rd-sys-img" />
+                    </div>
+                    <div class="rd-sys-details">
+                      <h4>Bộ Xử Lý &amp; Mô Hình AI Nhúng</h4>
+                      <p>Mạch xử lý nhúng hiệu năng cao chạy song song mô hình YOLOv9 phân vùng thời gian thực và mô hình 1D-CNN phân loại độ chín.</p>
+                      <ul class="rd-sys-specs-list">
+                        <li><strong>Phần cứng:</strong> <span>Embedded AI Processor</span></li>
+                        <li><strong>Mô hình:</strong> <span>YOLOv9-seg &amp; 1D-CNN</span></li>
+                        <li><strong>Tự học:</strong> <span>Reinforcement Learning</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="p1-flow-col">
+              <div class="hsi-flow">
+                <div class="hsi-step">
+                  <div class="hsi-icon">💡</div>
+                  <div class="hsi-text"><strong>Light Sources</strong><span>Chiếu sáng dạng dòng</span></div>
+                </div>
+                <div class="hsi-arrow-down">↓</div>
+                <div class="hsi-step highlight">
+                  <div class="hsi-icon">🍓</div>
+                  <div class="hsi-text"><strong>Strawberry on Resin Tray</strong><span>Line scan theo băng tải</span></div>
+                </div>
+                <div class="hsi-arrow-down">↓</div>
+                <div class="hsi-cube-viz">
+                  <div class="cube-layers">
+                    <div class="cl cl1"></div><div class="cl cl2"></div><div class="cl cl3"></div><div class="cl cl4"></div><div class="cl cl5"></div>
+                  </div>
+                  <div class="cube-labels"><span>x</span><span>y</span><span>λ wavelength</span></div>
+                  <p class="cube-caption">Hyperspectral Data Cube</p>
+                </div>
+                <div class="hsi-arrow-down">↓</div>
+                <div class="hsi-step">
+                  <div class="hsi-icon">🔬</div>
+                  <div class="hsi-text"><strong>Brix Measurement</strong><span>Top &amp; Bottom Section</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="p1-chart-col">
+              <div class="spectra-chart">
+                <div class="sc-title">Reflectance Spectra</div>
+                <div class="sc-legend">
+                  <span><i style="background:#22c55e;"></i>Healthy</span>
+                  <span><i style="background:#f59e0b;"></i>12h</span>
+                  <span><i style="background:#ef4444;"></i>24h</span>
+                  <span><i style="background:#8b5cf6;"></i>48h</span>
+                </div>
+                <div class="sc-chart-area">
+                  <svg viewBox="0 0 300 150" class="spectra-svg">
+                    <path d="M10,120 Q40,80 80,60 Q120,40 160,50 Q200,60 240,55 Q290,50 290,50" fill="none" stroke="#22c55e" stroke-width="2.5"/>
+                    <path d="M10,125 Q40,88 80,70 Q120,52 160,60 Q200,68 290,58" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,2"/>
+                    <path d="M10,130 Q40,95 80,78 Q120,62 160,70 Q200,76 290,66" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="4,2"/>
+                    <path d="M10,133 Q40,100 80,86 Q120,72 160,78 Q200,83 290,75" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="4,2"/>
+                    <text x="10" y="145" fill="#6b7280" font-size="8">500</text>
+                    <text x="130" y="145" fill="#6b7280" font-size="8">700</text>
+                    <text x="260" y="145" fill="#6b7280" font-size="8">1000nm</text>
+                  </svg>
+                </div>
+                <div class="sc-title" style="margin-top:12px;">Wavelength Weight Distribution</div>
+                <div class="ww-bars" id="ww-bars"></div>
+                <div class="ww-axis"><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-footer-metrics">
+            <div class="pfm-item"><span class="pfm-val">98.78%</span><span class="pfm-key">Phát hiện sâu bệnh</span></div>
+            <div class="pfm-divider"></div>
+            <div class="pfm-item"><span class="pfm-val">13-40%</span><span class="pfm-key">Tiết kiệm nước tưới</span></div>
+            <div class="pfm-divider"></div>
+            <div class="pfm-item"><span class="pfm-val">NeurIPS 2026</span><span class="pfm-key">Thien Nhan Vo — AI conference</span></div>
+          </div>
+        </div>
+
+        <!-- PHASE 2: OPTIMIZATION DETECTION -->
+        <div class="phase-content" id="phase2">
+          <div class="p2-layout">
+            <div class="p2-section">
+              <h4 class="p2-section-title">📊 Band Selection Network → 1D CNN Classification</h4>
+              <div class="cnn-arch">
+                <div class="cnn-block input-block">
+                  <div class="cnn-cube-small"><div class="ccs1"></div><div class="ccs2"></div><div class="ccs3"></div></div>
+                  <span>HSI Cube<br/><small>M×N×λ</small></span>
+                </div>
+                <div class="cnn-arrow">→</div>
+                <div class="cnn-block">
+                  <div class="cnn-layer-stack blue"><div></div><div></div><div></div></div>
+                  <span>Band<br/><small>Selection</small></span>
+                </div>
+                <div class="cnn-arrow">→</div>
+                <div class="cnn-group">
+                  <div class="cnn-group-label">1D Conv × 3</div>
+                  <div class="cnn-layers-row">
+                    <div class="cnn-layer-bar" style="height:64px;background:#3b82f6;">64</div>
+                    <div class="cnn-layer-bar" style="height:60px;background:#2563eb;">64</div>
+                    <div class="cnn-layer-bar" style="height:56px;background:#1d4ed8;">64</div>
+                  </div>
+                  <span>ReLU + MaxPool</span>
+                </div>
+                <div class="cnn-arrow">→</div>
+                <div class="cnn-group">
+                  <div class="cnn-group-label">1D Conv × 3</div>
+                  <div class="cnn-layers-row">
+                    <div class="cnn-layer-bar" style="height:52px;background:#ef4444;">32</div>
+                    <div class="cnn-layer-bar" style="height:48px;background:#dc2626;">32</div>
+                    <div class="cnn-layer-bar" style="height:44px;background:#b91c1c;">32</div>
+                  </div>
+                  <span>ReLU + MaxPool</span>
+                </div>
+                <div class="cnn-arrow">→</div>
+                <div class="cnn-block">
+                  <div class="cnn-fc-stack">
+                    <div class="cnn-fc-dot" style="background:#22c55e;"></div>
+                    <div class="cnn-fc-dot" style="background:#22c55e;"></div>
+                    <div class="cnn-fc-dot" style="background:#22c55e;"></div>
+                    <div class="cnn-fc-dot" style="background:#22c55e;"></div>
+                    <div class="cnn-fc-dot" style="background:#22c55e;"></div>
+                  </div>
+                  <span>FC + SoftMax</span>
+                </div>
+                <div class="cnn-arrow">→</div>
+                <div class="cnn-block output-block">
+                  <div class="cnn-output-labels">
+                    <div class="col-label ripe">Ripe 🍓</div>
+                    <div class="col-label ripe">Ripe 🍓</div>
+                    <div class="col-label bad">Damage 🥀</div>
+                    <div class="col-label bad">Damage 🥀</div>
+                  </div>
+                  <span>Predicted Label</span>
+                </div>
+              </div>
+            </div>
+            <div class="p2-section">
+              <h4 class="p2-section-title">🧠 Teacher-Student Model với Reinforcement Learning</h4>
+              <div class="rl-diagram">
+                <div class="rl-col">
+                  <div class="rl-node"><div class="rln-cube"></div><span>HSI Cube<br/><small>Question</small></span></div>
+                  <div class="rl-node"><div class="rln-cube"></div><span>HSI Cube<br/><small>Q &amp; Answer</small></span></div>
+                </div>
+                <div class="rl-arrows-center">
+                  <div class="rl-arrow-up" style="color:#ef4444;">↑ Reward from Correctness</div>
+                  <div class="rl-center-box teacher"><span class="rl-box-icon">🧑‍🏫</span><strong>Teacher Model</strong></div>
+                  <div class="rl-arrow-down" style="color:#22c55e;">↓ Reward from Feedback</div>
+                </div>
+                <div class="rl-mid-col">
+                  <div class="rl-node answer-node"><span class="rln-icon">📝</span><span>Answer Data</span></div>
+                  <div class="rl-rl-badge">RL</div>
+                  <div class="rl-node explain-node"><span class="rln-icon">💡</span><span>Explanation</span></div>
+                </div>
+                <div class="rl-arrows-center">
+                  <div class="rl-goal"><div class="rl-goal-icon">🎯</div><span>Learning to Solve</span></div>
+                  <div class="rl-center-box student"><span class="rl-box-icon">👶</span><strong>Student Model</strong></div>
+                  <div class="rl-goal"><div class="rl-goal-icon">📈</div><span>Learning to Teach</span></div>
+                </div>
+                <div class="rl-col">
+                  <div class="rl-node final-node">
+                    <span class="rln-icon">🤖</span>
+                    <strong>Final Reasoning Model</strong>
+                    <span class="fn-badge">Active</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p2-citation">
+                <em>The proposed data preprocessing framework was first introduced at NeurIPS 2026, a top-tier AI conference. (Thien Nhan Vo, 2026)</em>
+              </div>
+            </div>
+          </div>
+          <div class="phase-footer-metrics">
+            <div class="pfm-item"><span class="pfm-val">YOLOv9</span><span class="pfm-key">Object Detection backbone</span></div>
+            <div class="pfm-divider"></div>
+            <div class="pfm-item"><span class="pfm-val">1D CNN</span><span class="pfm-key">Spectral classification</span></div>
+            <div class="pfm-divider"></div>
+            <div class="pfm-item"><span class="pfm-val">Teacher-Student RL</span><span class="pfm-key">Self-improving AI framework</span></div>
+          </div>
+        </div>
+
+        <!-- PHASE 3: PATHFINDING ALGORITHMS -->
+        <div class="phase-content" id="phase3">
+          <div class="p3-layout">
+            <div class="p3-section">
+              <h4 class="p2-section-title">🚜 Multi-Agent Pathfinding với Graph-based Optimization</h4>
+              <div class="p3-top-row">
+                <div class="p3-block">
+                  <div class="ma-diagram">
+                    <div class="ma-col">
+                      <div class="ma-agent" style="--ac:#3b82f6;">Agent-1</div>
+                      <div class="ma-agent" style="--ac:#f59e0b;">Agent-2</div>
+                      <div class="ma-agent" style="--ac:#ef4444;">Agent-N</div>
+                    </div>
+                    <div class="ma-arrow">→</div>
+                    <div class="ma-repr">
+                      <div class="ma-repr-title">Fully Decoupled</div>
+                      <div class="ma-nodes">
+                        <div class="mn" style="background:#3b82f6;left:20%;top:30%;"></div>
+                        <div class="mn" style="background:#f59e0b;left:60%;top:20%;"></div>
+                        <div class="mn" style="background:#ef4444;left:40%;top:65%;"></div>
+                        <div class="mn" style="background:#22c55e;left:15%;top:70%;"></div>
+                        <div class="mn" style="background:#8b5cf6;left:75%;top:55%;"></div>
+                      </div>
+                    </div>
+                    <div class="ma-arrow">→</div>
+                    <div class="ma-repr">
+                      <div class="ma-repr-title">Partially Coupled</div>
+                      <div class="ma-nodes">
+                        <div class="mn" style="background:#3b82f6;left:25%;top:30%;"></div>
+                        <div class="mn" style="background:#f59e0b;left:65%;top:20%;"></div>
+                        <div class="mn" style="background:#ef4444;left:45%;top:60%;"></div>
+                        <div class="mn" style="background:#22c55e;left:20%;top:68%;"></div>
+                        <div class="mn" style="background:#8b5cf6;left:72%;top:52%;"></div>
+                        <svg style="position:absolute;inset:18px 0 0;width:100%;height:calc(100% - 18px);">
+                          <line x1="25%" y1="15%" x2="65%" y2="5%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                          <line x1="65%" y1="5%" x2="45%" y2="48%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                          <line x1="45%" y1="48%" x2="72%" y2="38%" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="p3-block-label">Biểu diễn thế giới đa tác nhân</p>
+                </div>
+                <div class="p3-block">
+                  <div class="graph-viz">
+                    <div class="gv-section">
+                      <div class="gv-title" style="color:#ec4899;">Visibility Graph</div>
+                      <svg viewBox="0 0 120 100" class="gv-svg">
+                        <rect x="20" y="15" width="25" height="20" fill="#374151" rx="3"/>
+                        <rect x="70" y="30" width="20" height="25" fill="#374151" rx="3"/>
+                        <rect x="30" y="60" width="30" height="20" fill="#374151" rx="3"/>
+                        <line x1="5" y1="5" x2="45" y2="15" stroke="#ec4899" stroke-width="1.5"/>
+                        <line x1="45" y1="15" x2="70" y2="30" stroke="#ec4899" stroke-width="1.5"/>
+                        <line x1="70" y1="30" x2="90" y2="55" stroke="#ec4899" stroke-width="1.5"/>
+                        <line x1="90" y1="55" x2="115" y2="95" stroke="#ec4899" stroke-width="1.5"/>
+                        <circle cx="5" cy="5" r="3" fill="#22c55e"/>
+                        <circle cx="115" cy="95" r="3" fill="#f59e0b"/>
+                        <text x="3" y="14" fill="#22c55e" font-size="6">S</text>
+                        <text x="112" y="90" fill="#f59e0b" font-size="6">T</text>
+                      </svg>
+                    </div>
+                    <div class="gv-section">
+                      <div class="gv-title" style="color:#22c55e;">Maklink Graph</div>
+                      <svg viewBox="0 0 120 100" class="gv-svg">
+                        <rect x="15" y="10" width="20" height="22" fill="#374151" rx="3"/>
+                        <rect x="65" y="28" width="22" height="20" fill="#374151" rx="3"/>
+                        <rect x="28" y="58" width="28" height="18" fill="#374151" rx="3"/>
+                        <line x1="0" y1="50" x2="120" y2="50" stroke="#22c55e" stroke-width="0.5" opacity="0.3"/>
+                        <line x1="60" y1="0" x2="60" y2="100" stroke="#22c55e" stroke-width="0.5" opacity="0.3"/>
+                        <polyline points="5,95 35,10 87,38 115,5" fill="none" stroke="#22c55e" stroke-width="2"/>
+                        <circle cx="5" cy="95" r="3" fill="#3b82f6"/>
+                        <circle cx="115" cy="5" r="3" fill="#f59e0b"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <p class="p3-block-label">Đồ thị tìm đường tối ưu</p>
+                </div>
+                <div class="p3-block">
+                  <svg viewBox="0 0 160 130" class="rrt-svg">
+                    <ellipse cx="120" cy="65" rx="35" ry="50" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="5,3"/>
+                    <line x1="40" y1="100" x2="60" y2="80" stroke="#4b5563" stroke-width="1.5"/>
+                    <line x1="60" y1="80" x2="75" y2="55" stroke="#4b5563" stroke-width="1.5"/>
+                    <line x1="75" y1="55" x2="95" y2="40" stroke="#4b5563" stroke-width="1.5"/>
+                    <line x1="60" y1="80" x2="85" y2="90" stroke="#4b5563" stroke-width="1"/>
+                    <line x1="40" y1="100" x2="60" y2="80" stroke="#22c55e" stroke-width="2.5"/>
+                    <line x1="60" y1="80" x2="75" y2="55" stroke="#22c55e" stroke-width="2.5"/>
+                    <line x1="75" y1="55" x2="95" y2="40" stroke="#22c55e" stroke-width="2.5"/>
+                    <line x1="95" y1="40" x2="115" y2="35" stroke="#22c55e" stroke-width="2.5"/>
+                    <line x1="85" y1="73" x2="115" y2="45" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="3,2"/>
+                    <text x="88" y="67" fill="#ef4444" font-size="7">p &lt; Pa</text>
+                    <circle cx="40" cy="100" r="5" fill="#3b82f6"/>
+                    <text x="34" y="114" fill="#6b7280" font-size="7">Xstart</text>
+                    <circle cx="115" cy="35" r="5" fill="#f59e0b"/>
+                    <text x="108" y="29" fill="#6b7280" font-size="7">Xgoal</text>
+                    <circle cx="75" cy="55" r="4" fill="#22c55e"/>
+                    <circle cx="85" cy="73" r="3" fill="#8b5cf6"/>
+                    <text x="87" y="76" fill="#8b5cf6" font-size="6">Xrand</text>
+                  </svg>
+                  <p class="p3-block-label">RRT* Optimal Pathfinding</p>
+                </div>
+              </div>
+            </div>
+            <div class="p3-section">
+              <h4 class="p2-section-title">🕸️ Topology Optimization - Maze &amp; Random Grid</h4>
+              <div class="topology-row">
+                <div class="topo-card">
+                  <div class="topo-title">Maze-128×128</div>
+                  <div class="maze-viz" id="maze-viz"></div>
+                  <div class="topo-metric">Normalized BC: <span class="tm-val">0.82</span></div>
+                </div>
+                <div class="topo-card">
+                  <div class="topo-title">Random-64×64</div>
+                  <div class="scatter-viz" id="scatter-viz"></div>
+                  <div class="topo-metric">Normalized BC: <span class="tm-val">0.61</span></div>
+                </div>
+                <div class="topo-info-col">
+                  <div class="ti-item"><div class="ti-icon">🎯</div><div><strong>Multi-Objective Graph Search</strong><p>Tối ưu đồng thời thời gian, năng lượng và va chạm</p></div></div>
+                  <div class="ti-item"><div class="ti-icon">🤖</div><div><strong>Fully / Partially Decoupled</strong><p>Hỗ trợ fleet đơn vị và đa robot song song</p></div></div>
+                  <div class="ti-item"><div class="ti-icon">📈</div><div><strong>Betweenness Centrality</strong><p>Phân tích điểm nút quan trọng, tối ưu lượng di chuyển</p></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-footer-metrics">
+            <div class="pfm-item"><span class="pfm-val">RRT*</span><span class="pfm-key">Optimal pathfinding algorithm</span></div>
+            <div class="pfm-divider"></div>
+            <div class="pfm-item"><span class="pfm-val">Multi-agent</span><span class="pfm-key">Hỗ trợ fleet nhiều robot</span></div>
+            <div class="pfm-divider"></div>
+            <div class="pfm-item"><span class="pfm-val">50-75%</span><span class="pfm-key">Giảm chi phí lao động</span></div>
+          </div>
+        </div>
+
+      </div><!-- end phase-content-area -->
+    </div>
+  </section>
+
+  <!-- ===== COMPETITIVE ADVANTAGE ===== -->
+  <section class="competition" id="competition">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lợi Thế Cạnh Tranh</span>
+        <h2 class="section-title">AgriHarvest AI <span class="text-accent">Khác Biệt</span> Như Thế Nào?</h2>
+      </div>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table" id="comparison-table">
+          <thead>
+            <tr>
+              <th>Tiêu chí</th>
+              <th class="our-col">AgriHarvest AI <span class="our-badge">Robotist</span></th>
+              <th>Dogtooth<br/>Technologies (Úc)</th>
+              <th>Octinion<br/>(OCTINION) (Hà Lan)</th>
+              <th>Fieldwork<br/>Robotics (Mỹ)</th>
+              <th>Agrobot<br/>(Trung Quốc)</th>
+              <th>Giải pháp thủ công /<br/>bán tự động phổ biến</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Công nghệ cốt lõi</td>
+              <td class="our-col"><strong>AI + HSI đa phổ + Robot + Hệ thống dữ liệu</strong></td>
+              <td>Thị giác máy tính (RGB) + Robot</td>
+              <td>Thị giác máy tính (RGB) + Deep Learning</td>
+              <td>Thị giác máy tính (RGB) + Robot</td>
+              <td>Thị giác máy tính (RGB) + Robot</td>
+              <td>Thủ công / cảm nhận bằng mắt thường</td>
+            </tr>
+            <tr>
+              <td>Thu hoạch tự động</td>
+              <td class="our-col"><strong>Có (100%)</strong></td>
+              <td>Có (100%)</td>
+              <td>Có (100%)</td>
+              <td>Có (100%)</td>
+              <td>Có (100%)</td>
+              <td>Không / Bán tự động</td>
+            </tr>
+            <tr>
+              <td>Kiểm tra chất lượng<br/><small>(độ chín, dập ẩn, Brix...)</small></td>
+              <td class="our-col"><strong>Có – HSI phân tích bên trong quả</strong></td>
+              <td>Có – RGB, ngoại quan</td>
+              <td>Có – RGB, ngoại quan</td>
+              <td>Có – RGB, ngoại quan</td>
+              <td>Có – RGB, ngoại quan</td>
+              <td>Không / Dựa vào kinh nghiệm</td>
+            </tr>
+            <tr>
+              <td>Độ chính xác</td>
+              <td class="our-col"><strong>98.78%</strong></td>
+              <td>85 – 90%</td>
+              <td>85 – 92%</td>
+              <td>85 – 90%</td>
+              <td>80 – 90%</td>
+              <td>60 – 70%</td>
+            </tr>
+            <tr>
+              <td>Chi phí đầu tư ước tính<br/><small>(cho 1 hệ thống)</small></td>
+              <td class="our-col" style="color: var(--color-green-light); font-weight: bold;">80.000 – 120.000 USD</td>
+              <td>150.000 – 250.000 USD</td>
+              <td>200.000 – 300.000 USD</td>
+              <td>150.000 – 250.000 USD</td>
+              <td>100.000 – 150.000 USD</td>
+              <td>5.000 – 20.000 USD</td>
+            </tr>
+            <tr>
+              <td>Bảo trì &amp; hỗ trợ</td>
+              <td class="our-col"><strong>Linh kiện trong nước, bảo trì dễ dàng, hỗ trợ nhanh</strong></td>
+              <td>Phụ thuộc nhà sản xuất, chi phí cao</td>
+              <td>Phụ thuộc nhập khẩu, bảo trì phức tạp</td>
+              <td>Phụ thuộc nhập khẩu, bảo trì phức tạp</td>
+              <td>Phụ thuộc nhà cung cấp, thời gian chờ lâu</td>
+              <td>Dễ dàng</td>
+            </tr>
+            <tr>
+              <td>Phù hợp với nông trại &amp; HTX vừa &amp; nhỏ</td>
+              <td class="our-col">
+                <span class="badge-status-green">Rất phù hợp <i class="badge-icon">✓</i></span>
+              </td>
+              <td>
+                <span class="badge-status-red">Khó tiếp cận <i class="badge-icon">✗</i></span>
+              </td>
+              <td>
+                <span class="badge-status-red">Khó tiếp cận <i class="badge-icon">✗</i></span>
+              </td>
+              <td>
+                <span class="badge-status-red">Khó tiếp cận <i class="badge-icon">✗</i></span>
+              </td>
+              <td>
+                <span class="badge-status-yellow">Trung bình <i class="badge-icon">○</i></span>
+              </td>
+              <td>
+                <span class="badge-status-green">Phù hợp <i class="badge-icon">✓</i></span>
+              </td>
+            </tr>
+            <tr>
+              <td>Loại cây trồng hỗ trợ</td>
+              <td class="our-col"><strong>Dâu tây (tối ưu) + có thể mở rộng nhiều loại nông sản khác</strong></td>
+              <td>Dâu tây</td>
+              <td>Dâu tây, cà chua</td>
+              <td>Rau lá, dâu tây</td>
+              <td>Dâu tây, cà chua</td>
+              <td>Tất cả (nhưng năng suất thấp)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARKET SECTION ===== -->
+  <section class="market" id="market">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Thị Trường Mục Tiêu</span>
+        <h2 class="section-title">Khách Hàng <span class="text-accent">Mục Tiêu</span> & Chiến Lược</h2>
+      </div>
+      <div class="market-layout">
+        <div class="market-focus">
+          <div class="market-focus-header">
+            <span class="mf-icon">🎯</span>
+            <h3>Thị Trường Mục Tiêu</h3>
+          </div>
+          <p>Tập trung trước hết vào các trang trại trồng trái cây giá trị cao, đặc biệt là dâu tây, cà chua, xoài và các loại nông sản dễ hư hỏng, đòi hỏi kiểm soát chất lượng chặt chẽ.</p>
+          <div class="adoption-flow">
+            <div class="af-step active-step">
+              <span class="afs-num">1</span>
+              <span class="afs-label">Adoption</span>
+            </div>
+            <div class="af-arrow">→</div>
+            <div class="af-step">
+              <span class="afs-num">2</span>
+              <span class="afs-label">Shared Usage</span>
+            </div>
+            <div class="af-arrow">→</div>
+            <div class="af-step">
+              <span class="afs-num">3</span>
+              <span class="afs-label">Individual Ownership</span>
+            </div>
+          </div>
+        </div>
+        <div class="market-segments">
+          <div class="segment-card" id="seg-farm">
+            <div class="seg-icon">📈</div>
+            <h4>Trang Trại Vừa & Nhỏ</h4>
+            <p class="seg-phase">Giai đoạn đầu · Ưu tiên</p>
+            <ul class="seg-points">
+              <li>Nhu cầu giảm phụ thuộc lao động thủ công</li>
+              <li>Phù hợp farm trồng trái cây giá trị cao</li>
+            </ul>
+          </div>
+          <div class="segment-card" id="seg-coop">
+            <div class="seg-icon">📈</div>
+            <h4>Hợp Tác Xã Nông Nghiệp</h4>
+            <p class="seg-phase">Mở rộng · Chia sẻ thiết bị</p>
+            <ul class="seg-points">
+              <li>Mô hình dùng chung thiết bị tối ưu chi phí</li>
+              <li>Triển khai theo nhóm thành viên/vùng trồng</li>
+            </ul>
+          </div>
+          <div class="segment-card" id="seg-factory">
+            <div class="seg-icon">📈</div>
+            <h4>Nhà Máy Sơ Chế & Xuất Khẩu</h4>
+            <p class="seg-phase">Mở rộng · Tiêu chuẩn hóa</p>
+            <ul class="seg-points">
+              <li>Hướng đến chuẩn hóa chất lượng &amp; truy xuất</li>
+              <li>Nâng cao tỷ lệ hàng đạt chuẩn xuất khẩu</li>
+            </ul>
+          </div>
+          <div class="segment-card" id="seg-enterprise">
+            <div class="seg-icon">📈</div>
+            <h4>Doanh Nghiệp NN Vừa &amp; Nhỏ</h4>
+            <p class="seg-phase">Mở rộng · Kiểm soát nguồn gốc</p>
+            <ul class="seg-points">
+              <li>Kiểm soát chất lượng nông sản từ nguồn</li>
+              <li>Mở rộng sang nông sản khác qua huấn luyện AI</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPACT SECTION ===== -->
+  <section class="impact" id="impact">
+    <div class="impact-bg"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" style="color:#a7f3d0; border-color:#a7f3d0;">Tác Động</span>
+        <h2 class="section-title" style="color:#fff;">Tác Động <span class="text-accent-light">Kinh Tế - Xã Hội<br/>Môi Trường</span></h2>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-pillar" id="imp-eco">
+          <div class="ip-icon-wrap" style="--ip-color: #22c55e;">
+            <span>👥</span>
+          </div>
+          <h3>Kinh Tế</h3>
+          <ul class="ip-list">
+            <li>Robot thu hoạch &amp; phân loại tăng hiệu quả lao động</li>
+            <li>Cắt giảm chi phí, tăng năng suất cây trồng</li>
+            <li>Nâng cao chất lượng đồng đều &amp; giá trị xuất khẩu</li>
+            <li>Giảm tổn thất do quả hư hỏng</li>
+          </ul>
+          <div class="ip-arrow"> Tăng hiệu quả vận hành &amp; cải thiện lợi nhuận cho nông trại</div>
+        </div>
+        <div class="impact-pillar" id="imp-social">
+          <div class="ip-icon-wrap" style="--ip-color: #3b82f6;">
+            <span>👥</span>
+          </div>
+          <h3>Xã Hội</h3>
+          <ul class="ip-list">
+            <li>Giảm gánh nặng lao động thủ công nặng nhọc</li>
+            <li>Tăng an toàn lao động, giảm sai sót</li>
+            <li>Tạo việc làm công nghệ: vận hành, bảo trì robot</li>
+            <li>Hỗ trợ nông hộ nhỏ tiếp cận công nghệ hiện đại</li>
+          </ul>
+          <div class="ip-arrow"> Góp phần nâng cao thu nhập &amp; thu hẹp khoảng cách phát triển</div>
+        </div>
+        <div class="impact-pillar" id="imp-env">
+          <div class="ip-icon-wrap" style="--ip-color: #10b981;">
+            <span>🌱</span>
+          </div>
+          <h3>Môi Trường</h3>
+          <ul class="ip-list">
+            <li>Theo dõi chất lượng cây trồng theo thời gian thực bằng AI &amp; HSI</li>
+            <li>Phát hiện sâu bệnh chính xác đến 98.78%</li>
+            <li>Giảm sử dụng thuốc BVTV, phân bón &amp; lãng phí tài nguyên</li>
+            <li>Tối ưu tưới tiêu &amp; bón phân chính xác</li>
+          </ul>
+          <div class="ip-arrow"> Thúc đẩy sản xuất nông nghiệp bền vững &amp; giảm ô nhiễm</div>
+        </div>
+      </div>
+
+      <!-- Key numbers -->
+      <div class="impact-numbers">
+        <div class="in-item" data-target="75" data-suffix="%" data-prefix="">
+          <span class="in-val" id="in-val-1">0%</span>
+          <span class="in-label">Giảm chi phí lao động</span>
+        </div>
+        <div class="in-item" data-target="15" data-suffix="%" data-prefix="+">
+          <span class="in-val" id="in-val-2">0%</span>
+          <span class="in-label">Tăng năng suất cây trồng</span>
+        </div>
+        <div class="in-item" data-target="19" data-suffix="%" data-prefix="+">
+          <span class="in-val" id="in-val-3">0%</span>
+          <span class="in-label">Tăng thu nhập nông dân</span>
+        </div>
+        <div class="in-item" data-target="40" data-suffix="%" data-prefix="-">
+          <span class="in-val" id="in-val-4">0%</span>
+          <span class="in-label">Tiết kiệm nước tưới tiêu</span>
+        </div>
+        <div class="in-item" data-target="98.78" data-suffix="%" data-prefix="">
+          <span class="in-val" id="in-val-5">0%</span>
+          <span class="in-label">Phát hiện sâu bệnh</span>
+        </div>
+      </div>
+
+      <!-- SDGs -->
+      <div class="sdg-section">
+        <h3 class="sdg-title">Dự Án Đóng Góp Vào Các SDGs</h3>
+        <div class="sdg-grid">
+          <div class="sdg-card" style="--sdg-color: #dda63a;">
+            <span class="sdg-num">SDG 2</span>
+            <span class="sdg-name">Xóa đói, an ninh lương thực</span>
+            <p>Nâng cao năng suất, giảm hao hụt sau thu hoạch</p>
+          </div>
+          <div class="sdg-card" style="--sdg-color: #a21942;">
+            <span class="sdg-num">SDG 8</span>
+            <span class="sdg-name">Việc làm bền vững</span>
+            <p>Cải thiện hiệu quả sản xuất &amp; tạo việc làm công nghệ</p>
+          </div>
+          <div class="sdg-card" style="--sdg-color: #fd6925;">
+            <span class="sdg-num">SDG 9</span>
+            <span class="sdg-name">Đổi mở>i &amp; hạ tầng</span>
+            <p>Ứng dụng AI, robot &amp; camera siêu quang phổ vào nông nghiệp</p>
+          </div>
+          <div class="sdg-card" style="--sdg-color: #bf8b2e;">
+            <span class="sdg-num">SDG 12</span>
+            <span class="sdg-name">Tiêu dùng &amp; sản xuất trách nhiệm</span>
+            <p>Phân loại chính xác, tối ưu đầu vào, giảm lãng phí thực phẩm</p>
+          </div>
+          <div class="sdg-card" style="--sdg-color: #3f7e44;">
+            <span class="sdg-num">SDG 13</span>
+            <span class="sdg-name">Hành động vì khí hậu</span>
+            <p>Giảm lãng phí tài nguyên &amp; hỗ trợ nông nghiệp thích ứng với khí hậu</p>
+          </div>
+        </div>
+        <p class="sdg-source">Nguồn tham khảo: TMA Solutions, 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARKETING / ROADMAP ===== -->
+  <section class="roadmap" id="finance">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Chiến Lược & Tài Chính</span>
+        <h2 class="section-title">Lộ Trình <span class="text-accent">2 Năm</span> & Mô Hình Kinh Doanh</h2>
+      </div>
+
+      <div class="strategy-section">
+        <div class="strategy-card">
+          <h3> Chiến Lược Marketing</h3>
+          <div class="positioning">
+            <span class="pos-label">Định vị sản phẩm</span>
+            <p class="pos-text">"AgriHarvest AI - Robot AI thu hoạch, phân loại và giám sát nông sản ngay tại vườn"</p>
+          </div>
+          <div class="go-to-market">
+            <span class="gtm-label">Go-to-Market Strategy</span>
+            <div class="gtm-flow">
+              <div class="gtm-step">
+                <span class="gtm-icon">🌱</span>
+                <span class="gtm-text">Adoption</span>
+                <span class="gtm-desc">Thử nghiệm tại farm đối tác</span>
+              </div>
+              <div class="gtm-arrow">→</div>
+              <div class="gtm-step">
+                <span class="gtm-icon">🤝</span>
+                <span class="gtm-text">Shared Usage</span>
+                <span class="gtm-desc">Mô hình dùng chung thiết bị</span>
+              </div>
+              <div class="gtm-arrow">→</div>
+              <div class="gtm-step">
+                <span class="gtm-icon">🤝</span>
+                <span class="gtm-text">Individual Ownership</span>
+                <span class="gtm-desc">Sở hữu robot riêng</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <div class="timeline">
+        <div class="timeline-header">
+          <h3>Lộ Trình Phát Triển 2 Năm</h3>
+        </div>
+        <div class="timeline-track">
+          <div class="tl-item" id="tl-q1">
+            <div class="tl-dot" style="--tl-color: #22c55e;"></div>
+            <div class="tl-content">
+              <span class="tl-period">Q1-Q2 · 2025</span>
+              <h4>Nghiên Cứu & Phát Triển</h4>
+              <p>Hoàn thiện thuật toán HSI, xây dựng dataset dâu tây, prototype robot đầu tiên</p>
+            </div>
+          </div>
+          <div class="tl-item" id="tl-q2">
+            <div class="tl-dot" style="--tl-color: #3b82f6;"></div>
+            <div class="tl-content">
+              <span class="tl-period">Q3-Q4 · 2025</span>
+              <h4>Thử Nghiệm Pilot</h4>
+              <p>Triển khai thử nghiệm tại 2-3 trang trại dâu tây tại Lâm Đồng, thu thập dữ liệu thực tế</p>
+            </div>
+          </div>
+          <div class="tl-item" id="tl-q3">
+            <div class="tl-dot" style="--tl-color: #f59e0b;"></div>
+            <div class="tl-content">
+              <span class="tl-period">Q1-Q2 · 2026</span>
+              <h4>Thương Mại Hóa</h4>
+              <p>Ra mắt sản phẩm thương mại, mở rộng sang cà chua &amp; xoài, tìm kiếm đối tác HTX</p>
+            </div>
+          </div>
+          <div class="tl-item" id="tl-q4">
+            <div class="tl-dot" style="--tl-color: #8b5cf6;"></div>
+            <div class="tl-content">
+              <span class="tl-period">Q3-Q4 · 2026</span>
+              <h4>Mở rộng Quy Mô</h4>
+              <p>Scale-up toàn quđc, phát triển mô hình SaaS giám sát đám mây, xuất khẩu sang Đông Nam Á</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Revenue Model -->
+      <div class="revenue-section">
+        <h3 class="rev-title">Mô Hình Kinh Doanh & Dự Báo Doanh Thu</h3>
+        <div class="revenue-grid">
+          <div class="rev-card" id="rev-hardware">
+            <div class="rev-icon">🤖</div>
+            <h4>Bán/Cho Thuê Robot</h4>
+            <p>Doanh thu từ bán hoặc cho thuê robot thu hoạch. Mô hình thuê phù hợp nông hộ nhỏ.</p>
+            <div class="rev-tag">Hardware Revenue</div>
+          </div>
+          <div class="rev-card" id="rev-saas">
+            <div class="rev-icon">💻</div>
+            <h4>Phần Mềm SaaS</h4>
+            <p>Phí đăng ký hàng tháng cho nền tảng giám sát AI, phân tích dữ liệu HSI và báo cáo chất lượng.</p>
+            <div class="rev-tag">Recurring Revenue</div>
+          </div>
+          <div class="rev-card" id="rev-service">
+            <div class="rev-icon">🛠️</div>
+            <h4>Dịch Vụ & Bảo Trì</h4>
+            <p>Hỗ trợ kỹ thuật, bảo trì robot, cập nhật mô hình AI và training dữ liệu theo yêu cầu.</p>
+            <div class="rev-tag">Service Revenue</div>
+          </div>
+          <div class="rev-card" id="rev-data">
+            <div class="rev-icon">📊</div>
+            <h4>Dữ liệu & Tư Vấn</h4>
+            <p>Cung cấp dữ liệu nông nghiệp tổng hợp và tư vấn ứng dụng AI cho doanh nghiệp lớn.</p>
+            <div class="rev-tag">Data Revenue</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cost Structure -->
+      <div class="cost-section">
+        <h3 class="cost-title">Cơ Cấu Chi Phí</h3>
+        <div class="cost-layout">
+          <div class="cost-robot">
+            <h4>Chi Phí Cấu Tạo 1 Robot</h4>
+            <div class="cost-bars">
+              <div class="cost-bar-item">
+                <span class="cb-label">Cơ khí &amp; Khung xe</span>
+                <div class="cb-bar-wrap">
+                  <div class="cb-bar" style="width:30%; background: linear-gradient(90deg, #22c55e, #16a34a);"></div>
+                </div>
+                <span class="cb-pct">30%</span>
+              </div>
+              <div class="cost-bar-item">
+                <span class="cb-label">Camera HSI &amp; Cảm biến</span>
+                <div class="cb-bar-wrap">
+                  <div class="cb-bar" style="width:35%; background: linear-gradient(90deg, #3b82f6, #1d4ed8);"></div>
+                </div>
+                <span class="cb-pct">35%</span>
+              </div>
+              <div class="cost-bar-item">
+                <span class="cb-label">Máy tính nhúng &amp; AI chip</span>
+                <div class="cb-bar-wrap">
+                  <div class="cb-bar" style="width:20%; background: linear-gradient(90deg, #f59e0b, #d97706);"></div>
+                </div>
+                <span class="cb-pct">20%</span>
+              </div>
+              <div class="cost-bar-item">
+                <span class="cb-label">Phần mềm &amp; Lắp ráp</span>
+                <div class="cb-bar-wrap">
+                  <div class="cb-bar" style="width:15%; background: linear-gradient(90deg, #8b5cf6, #6d28d9);"></div>
+                </div>
+                <span class="cb-pct">15%</span>
+              </div>
+            </div>
+          </div>
+          <div class="cost-annual">
+            <h4>Phân Bổ Chi Phí Hằng Năm</h4>
+            <div class="annual-chart">
+              <div class="ac-segment" style="--ac-pct: 40%; --ac-color: #22c55e;" title="R&D: 40%">
+                <span class="ac-label">R&amp;D 40%</span>
+              </div>
+              <div class="ac-segment" style="--ac-pct: 25%; --ac-color: #3b82f6;" title="Marketing: 25%">
+                <span class="ac-label">Marketing 25%</span>
+              </div>
+              <div class="ac-segment" style="--ac-pct: 20%; --ac-color: #f59e0b;" title="Vận hành: 20%">
+                <span class="ac-label">Vận hành 20%</span>
+              </div>
+              <div class="ac-segment" style="--ac-pct: 15%; --ac-color: #8b5cf6;" title="Hành chính: 15%">
+                <span class="ac-label">Hành chính 15%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM SECTION ===== -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Đội Ngũ</span>
+        <h2 class="section-title">Giới Thiệu <span class="text-accent">Đội Ngũ</span> Dự Án</h2>
+        <p class="section-desc">Hội tụ đội ngũ chuyên môn cao từ Ban cố vấn Giáo sư Quốc tế đến các kỹ sư sáng lập trẻ tài năng</p>
+      </div>
+
+      <!-- Advisory Board (Ban Cố Vấn) -->
+      <h3 class="team-subheading">Ban Cố Vấn Dự Án</h3>
+      <div class="team-grid">
+        <!-- Chen Peng -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #22c55e, #16a34a);">
+            <span class="avatar-initials">CP</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">GS. Chen Peng</h4>
+          <span class="team-role">Cố Vấn Kỹ Thuật &amp; Robotics</span>
+          <p class="team-desc">Đại học Khoa học và Công nghệ Trung Quốc. Chuyên gia đầu ngành về cơ học chính xác và robot tự hành.</p>
+        </div>
+        <!-- Stavros -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #22c55e, #16a34a);">
+            <span class="avatar-initials">SV</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">GS. Stavros Vougioukas</h4>
+          <span class="team-role">Cố Vấn Nông Nghiệp Thông Minh</span>
+          <p class="team-desc">Đại học California, Davis (Mỹ). Giáo sư hàng đầu về nông nghiệp thông minh và cơ giới hóa nông nghiệp.</p>
+        </div>
+        <!-- Ying Yibin -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #22c55e, #16a34a);">
+            <span class="avatar-initials">YY</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">GS. YING Yibin</h4>
+          <span class="team-role">Cố Vấn HSI &amp; Phân Tích Nông Sản</span>
+          <p class="team-desc">Đại học Chiết Giang, Hàng Châu. Chuyên gia phân tích chất lượng nông sản bằng ảnh quang phổ siêu đa phổ.</p>
+        </div>
+      </div>
+
+      <!-- PhD Text Banner -->
+      <div class="team-phd-text">
+        <span>✨ Cùng với <strong>3 PhD</strong> đến từ Đại học Khoa học và Công nghệ Trung Quốc và Đại học Chiết Giang, Hàng Châu</span>
+      </div>
+
+      <!-- Core Founders (Ban Sáng Lập) -->
+      <h3 class="team-subheading">Đội Ngũ Sáng Lập</h3>
+      <div class="team-grid">
+        <!-- Huỳnh Ngọc Ngân -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #3b82f6, #1d4ed8);">
+            <span class="avatar-initials">HN</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">Huỳnh Ngọc Ngân</h4>
+          <span class="team-role">Business Lead</span>
+          <p class="team-desc">Trường Đại học Ngoại Thương TPHCM. Quản lý mô hình tài chính, phân bổ cơ cấu chi phí sản xuất và liên kết đối tác doanh nghiệp.</p>
+        </div>
+        <!-- Nguyễn Xuân Phương Ngân -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #a855f7, #7e22ce);">
+            <span class="avatar-initials">XN</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">Nguyễn Xuân Phương Ngân</h4>
+          <span class="team-role">AI &amp; Commercial Lead</span>
+          <p class="team-desc">Trường Đại học Kinh Tế TPHCM. Thương mại hóa giải pháp, phát triển thị trường tiêu thụ và chuyển giao công nghệ AI.</p>
+        </div>
+        <!-- Võ Thiện Nhân -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #06b6d4, #0891b2);">
+            <span class="avatar-initials">TN</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">Võ Thiện Nhân</h4>
+          <span class="team-role">AI &amp; Tech Lead</span>
+          <p class="team-desc">Trường Đại học Công Nghệ TPHCM. Tác giả thuật toán phân loại và tiền xử lý HSI công bố tại hội nghị AI NeurIPS 2026.</p>
+        </div>
+        <!-- Trần Quốc Bình -->
+        <div class="team-card">
+          <div class="team-avatar" style="--avatar-bg: linear-gradient(135deg, #f97316, #ea580c);">
+            <span class="avatar-initials">QB</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <h4 class="team-name">Trần Quốc Bình</h4>
+          <span class="team-role">Marketing Lead</span>
+          <p class="team-desc">Trường Đại học Quốc Tế - ĐHQG TP.HCM. Điều phối chiến dịch marketing, quảng bá sản phẩm và tiếp cận các hợp tác xã nông sản.</p>
+        </div>
+      </div>
+
+      <div class="team-affiliation">
+        <div class="ta-logo">🚀</div>
+        <div class="ta-info">
+          <strong>Robotist · Startup 2026</strong>
+          <p>Dự án khởi nghiệp công nghệ cao được phát triển trong khuôn khổ chương trình ươm tạo khởi nghiệp, kết nối các nguồn lực nghiên cứu quốc tế xuất sắc.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / CTA ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div class="cc-content">
+          <div class="cc-badge">
+            <span>✉️</span> Sẵn sàng hợp tác?
+          </div>
+          <h2>Cùng Xây Dựng <span class="text-accent">Nông Nghiệp Tương Lai</span></h2>
+          <p>AgriHarvest AI đang tìm kiếm đối tác đầu tư, trang trại thử nghiệm và hợp tác xã nông nghiệp để cùng triển khai giải pháp công nghệ thay đổi ngành nông nghiệp Việt Nam.</p>
+          <div class="contact-form" id="contact-form">
+            <div class="cf-row">
+              <input type="text" id="cf-name" placeholder="Họ và tên" class="cf-input" />
+              <input type="email" id="cf-email" placeholder="Email" class="cf-input" />
+            </div>
+            <div class="cf-row">
+              <select id="cf-role" class="cf-input cf-select">
+                <option value="">Bạn là...?</option>
+                <option value="investor">Nhà đầu tư</option>
+                <option value="farm">Chủ trang trại</option>
+                <option value="cooperative">Hợp tác xã</option>
+                <option value="partner">Đđi tác doanh nghiệp</option>
+                <option value="media">Truyền thông</option>
+                <option value="other">Khác</option>
+              </select>
+              <input type="text" id="cf-org" placeholder="Tổ chức / Doanh nghiệp" class="cf-input" />
+            </div>
+            <textarea id="cf-message" placeholder="Nội dung liên hệ..." class="cf-textarea" rows="4"></textarea>
+            <button type="button" class="cf-submit" id="cf-submit-btn" onclick="submitForm()">
+              <span>Gửi Liên Hệ</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="cc-info">
+          <h3>Thông Tin Liên Hệ</h3>
+          <div class="ci-items">
+            <div class="ci-item">
+              <span class="ci-icon">📍</span>
+              <div>
+                <strong>Địa chỉ</strong>
+                <p>Nhật Tảo, Diên Hồng, Quận 10, TP. HCM</p>
+              </div>
+            </div>
+            <div class="ci-item">
+              <span class="ci-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <p>agriharvest.ai@robotist.vn</p>
+              </div>
+            </div>
+            <div class="ci-item">
+              <span class="ci-icon">🌐</span>
+              <div>
+                <strong>Website</strong>
+                <p>www.robotist.vn/agriharvest</p>
+              </div>
+            </div>
+          </div>
+          <div class="ci-project-info">
+            <div class="pi-item">
+              <span class="pi-label">Dự án</span>
+              <span class="pi-value">AgriHarvest AI</span>
+            </div>
+            <div class="pi-item">
+              <span class="pi-label">Đơn vị</span>
+              <span class="pi-value">Computer Science and Information Engineering, National Taiwan University</span>
+            </div>
+            <div class="pi-item">
+              <span class="pi-label">Năm</span>
+              <span class="pi-value">2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-layout">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">🌱</span>
+            <span class="logo-text">AgriHarvest <span class="logo-accent">AI</span></span>
+          </div>
+          <p>Robot AI thu hoạch, phân loại và giám sát nông sản thông minh. Cách mạng hóa nông nghiệp Việt Nam.</p>
+          <div class="footer-tags">
+            <span>#AIAgri</span>
+            <span>#RobotHarvest</span>
+            <span>#HSI</span>
+            <span>#Robotist2026</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Sản Phẩm</h5>
+          <ul>
+            <li><a href="#product">Giới Thiệu Robot</a></li>
+            <li><a href="#product">HSI Analytics</a></li>
+            <li><a href="#product">AI Detection</a></li>
+            <li><a href="#product">Pathfinding</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Doanh Nghiệp</h5>
+          <ul>
+            <li><a href="#market">Khách Hàng</a></li>
+            <li><a href="#finance">Tài Chính</a></li>
+            <li><a href="#impact">Tác Động</a></li>
+            <li><a href="#team">Đội Ngũ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Liên Kết</h5>
+          <ul>
+            <li><a href="#contact">Liên Hệ</a></li>
+            <li><a href="#">National Taiwan University</a></li>
+            <li><a href="#">Báo Cáo Dự Án</a></li>
+            <li><a href="#">NeurIPS 2026</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AgriHarvest AI · Robotist. All rights reserved.</p>
+        <p>Nguồn tham khảo: TMA Solutions, 2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✅</span>
+    <span class="toast-msg" id="toast-msg">Gửi thành công!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
